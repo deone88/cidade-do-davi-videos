@@ -4,3 +4,7 @@ data | reel | tema | frase de abertura
 2026-12-01 | r2 | 2. Horas montando o visual | Lembra quando a gente passava horas montando o visual antes de dançar?
 2026-12-01 | r3 | 3. O rival do 1º lugar | Todo mundo tinha aquele amigo que vivia disputando o primeiro lugar com você.
 2026-12-01 | r4 | 4. Voltar no tempo | E se você pudesse voltar pra época em que dançar com as setas era o melhor da noite?
+2026-12-02 | r1 | 5. A tensão do Perfect pra não perder o combo | Você ainda sente aquele frio na barriga?
+2026-12-02 | r2 | 6. Juntar a turma depois da aula | Lembra de juntar a turma depois da aula?
+2026-12-02 | r3 | 7. Criar a sala e esperar os amigos entrarem | Quem aí já criou sala e ficou esperando?
+2026-12-02 | r4 | 8. O dedo que já sabe o caminho | E aí, seu dedo ainda lembra o caminho?
