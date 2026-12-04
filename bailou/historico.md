@@ -8,3 +8,7 @@ data | reel | tema | frase de abertura
 2026-12-02 | r2 | 6. Juntar a turma depois da aula | Lembra de juntar a turma depois da aula?
 2026-12-02 | r3 | 7. Criar a sala e esperar os amigos entrarem | Quem aí já criou sala e ficou esperando?
 2026-12-02 | r4 | 8. O dedo que já sabe o caminho | E aí, seu dedo ainda lembra o caminho?
+2026-12-03 | r1 | 9. Antes: lan house. Agora: celular | Antes: fila na lan house. Agora: celular.
+2026-12-03 | r2 | 10. "Só mais uma" até tarde da noite | POV: era pra ser só mais uma.
+2026-12-03 | r3 | 11. Errar a última seta | Quem nunca errou a última seta?
+2026-12-03 | r4 | 12. O pet que te acompanhava | Lembra do pet que te acompanhava?

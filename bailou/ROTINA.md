@@ -41,7 +41,7 @@ FATOS (use só isto): jogo de dança de setas — aparecem setas, você repete a
 - 96,5–98,3 e 104–107 sala com pôr do sol no Rio (antes de começar)
 - 107–125,5 começo da partida ("Prepare-se", primeiras setas)
 - 129,4–156,5 partida: setas, GREAT (~142 e ~150), PERFECT (~147), combo subindo (combo 8 ~154)
-- PROIBIDO: 98,4–103,9 (lista de músicas com nomes de artistas), 125,6–129,2 (popup do Windows), 47,8–50. O script já desvia, mas escolha bem.
+- PROIBIDO: 98,4–103,9 (lista de músicas com nomes de artistas), 117,8–121,2 e 125,6–129,2 (popups do Windows), 47,8–50. O script já desvia, mas escolha bem.
 Combine o corte com a frase (frase de visual → loja; de sala → 56–96; de Perfect/combo → 140–156; de lembrança → sala no Rio). Varie os cortes entre os reels do dia e comece cada reel com partida ou sala no Rio.
 
 ## Passo 5 — narrar e montar (um reel por vez)
@@ -54,7 +54,7 @@ Combine o corte com a frase (frase de visual → loja; de sala → 56–96; de P
             {"fala": "Entra na pista: bailou ponto site.", "tela": "CTA", "clip": 2.0}]}
 ```
    `tela` até ~9 palavras; 1 a 2 palavras em `*destaque*`; pontuação DENTRO dos asteriscos (`*tempo?*`).
-4. `python3 bailou/kit/make_reel.py /tmp/bailou/rN.json` e abra (Read) o `rN_conferir.jpg`: legenda inteira e legível, nada de lista de músicas ou popup. Se precisar, corrija o JSON e rode de novo (não gasta crédito).
+4. `python3 bailou/kit/make_reel.py /tmp/bailou/rN.json` e abra (Read) o `rN_conferir.jpg`: legenda inteira e legível, nada de lista de músicas ou popup. Se precisar, corrija o JSON e rode de novo (não gasta crédito). Confira também se cada cena troca entre frases: se o script cortar no meio de uma frase, ponha `"cortes"` no JSON (meio da pausa entre frases, pelos `words` que o `creative_get_flow_run_status` devolve; ver `make_reel.py`).
 
 ## Passo 6 — hospedar
 1. Copie os MP4 para `bailou/out/HOJE/rN.mp4`; apague as pastas de `bailou/out/` com mais de 3 dias.

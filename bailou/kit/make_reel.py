@@ -15,6 +15,9 @@ roteiro.json:
 - "tela": legenda (até ~9 palavras). *palavra* fica verde-menta. Pontuação vai DENTRO dos asteriscos: "*tempo?*".
 - "clip": segundo da gravação onde a cena começa (veja LEIAME.md). O script ajusta se cair em trecho proibido.
 - A duração de cada cena sai das pausas da narração; o vídeo dura narração + 1,4 s.
+- "cortes" (opcional, no topo do JSON): lista com o fim de cada frase menos a última, em segundos do áudio
+  (meio da pausa entre a última palavra de uma frase e a primeira da seguinte, pelos "words" da ElevenLabs).
+  Use quando a detecção automática cortar no meio de uma frase.
 """
 import json, os, re, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
@@ -26,8 +29,8 @@ DM = os.path.join(KIT, "fonts", "DMSans.ttf")
 W, H, FG_H, FG_Y = 1080, 1920, 586, 690
 MINT, WHITE = (92, 242, 194), (255, 255, 255)
 # trechos liberados da gravação (início, fim). Fora deles: lista de músicas com nomes de artistas (98,4–103,9),
-# popup do Windows (125,6–129,2) e transição sem conteúdo (47,8–50).
-OK = [(0.5, 47.8), (50.0, 98.3), (104.0, 125.5), (129.4, 156.5)]
+# popups do Windows (117,8–121,2 e 125,6–129,2) e transição sem conteúdo (47,8–50).
+OK = [(0.5, 47.8), (50.0, 98.3), (104.0, 117.8), (121.2, 125.5), (129.4, 156.5)]
 
 
 def run(cmd):
@@ -152,7 +155,11 @@ def main():
     assert frases[-1]["tela"].strip().upper() == "CTA", "a última frase precisa ser CTA"
     narr = spec.get("narracao")
     if narr:
-        D, bs = boundaries(narr, [f["fala"] for f in frases])
+        if spec.get("cortes"):  # opcional: fins de frase (s do áudio), p.ex. dos timestamps de palavras da ElevenLabs
+            D, bs = dur(narr), [float(x) for x in spec["cortes"]]
+            assert len(bs) == len(frases) - 1, "cortes precisa ter (número de frases − 1) valores"
+        else:
+            D, bs = boundaries(narr, [f["fala"] for f in frases])
         total = D + 1.4
         cuts = [0.0] + [b + 0.15 for b in bs] + [total]
         game_vol = 0.10
