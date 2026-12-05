@@ -12,3 +12,4 @@ data | reel | tema | frase de abertura
 2026-12-03 | r2 | 10. "Só mais uma" até tarde da noite | POV: era pra ser só mais uma.
 2026-12-03 | r3 | 11. Errar a última seta | Quem nunca errou a última seta?
 2026-12-03 | r4 | 12. O pet que te acompanhava | Lembra do pet que te acompanhava?
+2026-12-04 | r1 | 13. Sábado na lan | Quem aí passava o sábado inteiro na lan?
