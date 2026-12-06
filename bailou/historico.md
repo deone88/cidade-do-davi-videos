@@ -13,3 +13,7 @@ data | reel | tema | frase de abertura
 2026-12-03 | r3 | 11. Errar a última seta | Quem nunca errou a última seta?
 2026-12-03 | r4 | 12. O pet que te acompanhava | Lembra do pet que te acompanhava?
 2026-12-04 | r1 | 13. Sábado na lan | Quem aí passava o sábado inteiro na lan?
+2026-12-05 | r1 | 14. "Você ainda lembra a sequência?" | Você ainda lembra a sequência?
+2026-12-05 | r2 | 15. O cabelo e o look que eram moda | Lembra do cabelo e do look da moda?
+2026-12-05 | r3 | 16. O primeiro combo alto | Quem aí lembra do primeiro combo alto?
+2026-12-05 | r4 | 17. Ver seu nome no ranking | E se o seu nome voltasse pro ranking?
