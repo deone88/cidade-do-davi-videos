@@ -17,3 +17,4 @@ data | reel | tema | frase de abertura
 2026-12-05 | r2 | 15. O cabelo e o look que eram moda | Lembra do cabelo e do look da moda?
 2026-12-05 | r3 | 16. O primeiro combo alto | Quem aí lembra do primeiro combo alto?
 2026-12-05 | r4 | 17. Ver seu nome no ranking | E se o seu nome voltasse pro ranking?
+2026-12-06 | r1 | 18. Marca quem dançava com você | Todo mundo tinha um parceiro de pista.
