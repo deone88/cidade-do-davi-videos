@@ -18,3 +18,7 @@ data | reel | tema | frase de abertura
 2026-12-05 | r3 | 16. O primeiro combo alto | Quem aí lembra do primeiro combo alto?
 2026-12-05 | r4 | 17. Ver seu nome no ranking | E se o seu nome voltasse pro ranking?
 2026-12-06 | r1 | 18. Marca quem dançava com você | Todo mundo tinha um parceiro de pista.
+2026-12-14 | r1 | 19. A música que não saía da cabeça | POV: a música não sai da sua cabeça.
+2026-12-14 | r2 | 20. Escolher a sala certa | Quem aí demorava pra escolher a sala?
+2026-12-14 | r3 | 1. Lan house lotada | Lembra quando a lan house enchia de gente?
+2026-12-14 | r4 | 2. Horas montando o visual | E se você voltasse a montar o visual?

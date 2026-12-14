@@ -10,6 +10,9 @@ Todo dia: até **4 reels novos** de nostalgia, feitos com cortes da gravação r
   - Ler posts: Windsor `get_data`, connector `instagram`, accounts `["17841455769055239"]`, fields `["date","timestamp","media_type","media_caption"]`, date_preset `last_3dT` (timestamp em UTC; São Paulo = UTC−3).
 - Facebook: Windsor `execute_action`, connector `facebook_organic`, account `1500194763174643`, action `create_reel`, params `{"video_url": URL, "description": LEGENDA_FB}`.
 - Voz: ElevenLabs `creative_generate_speech` com `voice_id` `ORgG8rwdAiMYRug8RJwR` (Ana Alice, feminina), `model_id` `eleven_v4`, `generations_count` 1. Créditos: `account_get_usage` (livre = character_limit − character_count).
+- Voz plano B (quando a ElevenLabs não tem créditos, ver Passo 2): Speko `audio_synthesize` com a voz feminina brasileira Ana Paula (Cartesia):
+  `{"text": NARRAÇÃO, "intent": {"language": "pt-BR", "optimizeFor": "accuracy"}, "voice": "1cf751f6-8749-43ab-98bd-230dd633abdb", "constraints": {"allowedProviders": {"tts": ["cartesia:sonic-3.5"]}}}`.
+  Saldo: Speko `credits_balance_get` (`balanceUsd`). NUNCA pague nem recarregue a Speko (a ElevenLabs dentro da Speko pede recarga: não use).
 
 ## Passo 1 — já postou hoje?
 1. `TZ=America/Sao_Paulo date +%F` = HOJE.
@@ -20,7 +23,9 @@ Todo dia: até **4 reels novos** de nostalgia, feitos com cortes da gravação r
 ## Passo 2 — quantos reels (créditos de voz são divididos com outros projetos)
 - livre ≥ 3.700 → **4 reels**
 - 800 ≤ livre < 3.700 → **1 reel**
-- livre < 800 → não publique; termine dizendo quantos créditos restam e que voltam no dia 20.
+- livre < 800 → use a **Speko** (plano B): se `balanceUsd` ≥ 0,50 → **4 reels** com a voz da Speko (cada reel custa uns US$ 0,02).
+  Só se a Speko também não tiver saldo, não publique; termine dizendo quantos créditos restam na ElevenLabs (voltam no dia 20) e o saldo da Speko.
+- Use uma só voz no dia (não misture ElevenLabs e Speko entre os reels do mesmo dia).
 
 ## Passo 3 — roteiros (tema nostalgia)
 Pegue os próximos temas da lista que ainda não aparecem em `historico.md` (quando todos já foram usados, recomece do 1, sempre com texto NOVO). Nunca repita frase de abertura, roteiro ou legenda do histórico.
@@ -54,6 +59,7 @@ Combine o corte com a frase (frase de visual → loja; de sala → 56–96; de P
             {"fala": "Entra na pista: bailou ponto site.", "tela": "CTA", "clip": 2.0}]}
 ```
    `tela` até ~9 palavras; 1 a 2 palavras em `*destaque*`; pontuação DENTRO dos asteriscos (`*tempo?*`).
+   **Com a Speko (plano B)**, no lugar dos itens 1 e 2: `audio_synthesize` UMA vez por roteiro (mesma regra: nunca repita para o mesmo texto). O resultado é grande e vai para um arquivo; o áudio WAV vem salvo ao lado (`mcp-Speko-blob-….wav`) e também em `audio_base64` no JSON — copie/decodifique para `/tmp/bailou/nN.wav` e converta: `ffmpeg -y -i nN.wav -codec:a libmp3lame -b:a 192k nN.mp3`. Depois chame `audio_transcribe` com o `synthesis_id`, `language` `pt-BR` e `word_timestamps` true: confira se a fala saiu certa e use os `words` para preencher `"cortes"` (meio da pausa entre frases; dá para refinar com `silencedetect`).
 4. `python3 bailou/kit/make_reel.py /tmp/bailou/rN.json` e abra (Read) o `rN_conferir.jpg`: legenda inteira e legível, nada de lista de músicas ou popup. Se precisar, corrija o JSON e rode de novo (não gasta crédito). Confira também se cada cena troca entre frases: se o script cortar no meio de uma frase, ponha `"cortes"` no JSON (meio da pausa entre frases, pelos `words` que o `creative_get_flow_run_status` devolve; ver `make_reel.py`).
 
 ## Passo 6 — hospedar
@@ -89,4 +95,4 @@ No Facebook, troque as duas linhas "📲 bailou.site (link …)" por "📲 https
 Só @audition.mobile e a Página Bailou. No máximo 4 reels + 4 stories por dia. Não comente, não responda, não apague nem edite posts, não crie anúncios, não gaste verba. Nunca use HeyGen. No repositório, mexa só em `bailou/`.
 
 ## Ao terminar
-Uma linha por reel: tema e 1ª frase; ID no Instagram; ID do post no Facebook (ou o erro exato). Mais uma linha com os créditos de voz que sobraram.
+Uma linha por reel: tema e 1ª frase; ID no Instagram; ID do post no Facebook (ou o erro exato). Mais uma linha com os créditos de voz que sobraram (ElevenLabs e, se usou, saldo da Speko) e qual voz foi usada.
