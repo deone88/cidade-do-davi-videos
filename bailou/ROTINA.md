@@ -1,7 +1,7 @@
 # Bailou — reels de nostalgia com narração feminina (todo dia, 21h13)
 
 Esta pasta é do **Bailou** (bailou.site). Não mexa no resto do repositório (é do Cidade do Davi).
-Todo dia: até **4 reels novos** de nostalgia, feitos com cortes da gravação real do jogo (`kit/gameplay.mp4`) e narração feminina da ElevenLabs, publicados no Instagram **@audition.mobile** (reel + story) e na **Página do Facebook Bailou**.
+Todo dia: **1 reel novo** de nostalgia, feito com cortes da gravação real do jogo (`kit/gameplay.mp4`) e narração feminina (ElevenLabs ou, sem créditos, Speko), publicado no Instagram **@audition.mobile** (reel + story) e na **Página do Facebook Bailou**.
 
 ## Contas e ferramentas (carregue com ToolSearch)
 - Instagram: Windsor `execute_action`, connector `instagram`, account `17841455769055239`.
@@ -20,19 +20,18 @@ Todo dia: até **4 reels novos** de nostalgia, feitos com cortes da gravação r
 3. Leia os posts recentes; se já houver reel de HOJE (horário de São Paulo) com `#nostalgia` na legenda, também não faça nada.
    (O reel das 20h17 é de outra tarefa e não tem `#nostalgia`: ignore-o.)
 
-## Passo 2 — quantos reels (créditos de voz são divididos com outros projetos)
-- livre ≥ 3.700 → **4 reels**
-- 800 ≤ livre < 3.700 → **1 reel**
-- livre < 800 → use a **Speko** (plano B): se `balanceUsd` ≥ 0,50 → **4 reels** com a voz da Speko (cada reel custa uns US$ 0,02).
+## Passo 2 — voz do dia (créditos de voz são divididos com outros projetos)
+Sempre **1 reel por dia** (para economizar a cota do Claude).
+- livre ≥ 800 → narre com a ElevenLabs.
+- livre < 800 → use a **Speko** (plano B): se `balanceUsd` ≥ 0,50 → narre com a voz da Speko (cada reel custa uns US$ 0,02).
   Só se a Speko também não tiver saldo, não publique; termine dizendo quantos créditos restam na ElevenLabs (voltam no dia 20) e o saldo da Speko.
-- Use uma só voz no dia (não misture ElevenLabs e Speko entre os reels do mesmo dia).
 
 ## Passo 3 — roteiros (tema nostalgia)
-Pegue os próximos temas da lista que ainda não aparecem em `historico.md` (quando todos já foram usados, recomece do 1, sempre com texto NOVO). Nunca repita frase de abertura, roteiro ou legenda do histórico.
+Pegue o próximo tema da lista que ainda não aparecem em `historico.md` (quando todos já foram usados, recomece do 1, sempre com texto NOVO). Nunca repita frase de abertura, roteiro ou legenda do histórico.
 1. Lan house lotada · 2. Horas montando o visual · 3. O rival do 1º lugar · 4. Voltar no tempo · 5. A tensão do Perfect pra não perder o combo · 6. Juntar a turma depois da aula · 7. Criar a sala e esperar os amigos entrarem · 8. O dedo que já sabe o caminho · 9. Antes: lan house. Agora: celular · 10. "Só mais uma" até tarde da noite · 11. Errar a última seta · 12. O pet que te acompanhava · 13. Sábado na lan · 14. "Você ainda lembra a sequência?" · 15. O cabelo e o look que eram moda · 16. O primeiro combo alto · 17. Ver seu nome no ranking · 18. Marca quem dançava com você · 19. A música que não saía da cabeça · 20. Escolher a sala certa
 
 Cada roteiro: 5 a 7 frases, NARRAÇÃO TOTAL ENTRE 220 E 320 CARACTERES.
-- Frase 1 = gatilho de curiosidade/nostalgia, até 8 palavras ("Quem aí lembra…", "Lembra quando…", "E se você pudesse…", "Todo mundo tinha…", "POV:…", "Antes x agora", "Você ainda…"). Varie a abertura entre os 4 reels.
+- Frase 1 = gatilho de curiosidade/nostalgia, até 8 palavras ("Quem aí lembra…", "Lembra quando…", "E se você pudesse…", "Todo mundo tinha…", "POV:…", "Antes x agora", "Você ainda…"). Varie a abertura em relação aos últimos dias do histórico.
 - Última frase SEMPRE: fala "Entra na pista: bailou ponto site." (ou "Bora ver quem ainda tem ritmo? Bailou ponto site.") e tela "CTA".
 - Escreva "bailou ponto site", nunca "bailou.site", na fala.
 - Só afirme o que está em FATOS. Nunca cite outro jogo, marca ou artista (fale "jogo de dança de setas", "aquele jogo de dança da lan house").
@@ -47,7 +46,7 @@ FATOS (use só isto): jogo de dança de setas — aparecem setas, você repete a
 - 107–125,5 começo da partida ("Prepare-se", primeiras setas)
 - 129,4–156,5 partida: setas, GREAT (~142 e ~150), PERFECT (~147), combo subindo (combo 8 ~154)
 - PROIBIDO: 98,4–103,9 (lista de músicas com nomes de artistas), 117,8–121,2 e 125,6–129,2 (popups do Windows), 47,8–50. O script já desvia, mas escolha bem.
-Combine o corte com a frase (frase de visual → loja; de sala → 56–96; de Perfect/combo → 140–156; de lembrança → sala no Rio). Varie os cortes entre os reels do dia e comece cada reel com partida ou sala no Rio.
+Combine o corte com a frase (frase de visual → loja; de sala → 56–96; de Perfect/combo → 140–156; de lembrança → sala no Rio). Varie os cortes em relação aos últimos dias e comece o reel com partida ou sala no Rio.
 
 ## Passo 5 — narrar e montar (um reel por vez)
 1. `creative_generate_speech` UMA vez com a narração inteira (todas as falas juntas, na ordem). Nunca repita a chamada para o mesmo texto (cobra de novo).
@@ -92,7 +91,7 @@ Legenda do Instagram (máx. 2.200 caracteres):
 No Facebook, troque as duas linhas "📲 bailou.site (link …)" por "📲 https://bailou.site" e use só `#nostalgia #jogodedanca #ritmo #bailou #juegodebaile`.
 
 ## Limites
-Só @audition.mobile e a Página Bailou. No máximo 4 reels + 4 stories por dia. Não comente, não responda, não apague nem edite posts, não crie anúncios, não gaste verba. Nunca use HeyGen. No repositório, mexa só em `bailou/`.
+Só @audition.mobile e a Página Bailou. No máximo 1 reel + 1 story no Instagram e 1 reel no Facebook por dia. Não comente, não responda, não apague nem edite posts, não crie anúncios, não gaste verba. Nunca use HeyGen. No repositório, mexa só em `bailou/`.
 
 ## Ao terminar
 Uma linha por reel: tema e 1ª frase; ID no Instagram; ID do post no Facebook (ou o erro exato). Mais uma linha com os créditos de voz que sobraram (ElevenLabs e, se usou, saldo da Speko) e qual voz foi usada.
