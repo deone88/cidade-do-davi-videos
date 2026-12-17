@@ -23,3 +23,4 @@ data | reel | tema | frase de abertura
 2026-12-14 | r3 | 1. Lan house lotada | Lembra quando a lan house enchia de gente?
 2026-12-14 | r4 | 2. Horas montando o visual | E se você voltasse a montar o visual?
 2026-12-15 | r1 | 3. O rival do 1º lugar | Cadê aquele seu rival do primeiro lugar?
+2026-12-16 | r1 | 4. Voltar no tempo | Quer voltar no tempo hoje?
