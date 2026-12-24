@@ -1,0 +1,5 @@
+env=np.convolve(np.abs(vo)[::480],np.ones(25)/25,'same');env=np.interp(np.arange(N),np.arange(len(env))*480,env)
+d=1-.5*np.clip(env/.05,0,1)
+mix=vo+mu*d*.75+fx*(1-.35*np.clip(env/.05,0,1))
+mix[-2400:]*=np.linspace(1,0,2400);mix=np.tanh(mix*1.1)
+sf.write('mix.wav',mix,SR)
