@@ -5,10 +5,9 @@ Mexa só na pasta `desenhosdostickers/`. O resto do repositório é de outros pr
 ## 1. Já existe?
 DIA = amanhã (São Paulo), formato AAAA-MM-DD. Se DIA já está em `historico-stories.md`, ou se o Metricool já tem STORY agendado para DIA (`getScheduledPosts`, brandId 7925602), termine.
 
-## 2. Limite do Metricool (plano grátis: 20 publicações por mês, somando Reels e Stories)
-Conte: linhas do histórico com "agendado" no mês de DIA + Reels agendados/publicados no mês (`getScheduledPosts` do mês e, se houver dados, `getAnalyticsDataByMetrics` com IGRE02/IGRE06).
-- Total < 12: agende (passo 6).
-- Total >= 12: NÃO agende (as vagas restantes são dos Reels). Faça o vídeo mesmo assim e entregue com SendUserFile para a Eduarda postar à mão com adesivo de link.
+## 2. Agendar sempre (sem contar limite)
+A dona da conta pediu em 26/12/2026 para postar normalmente, sem limite de publicações. NÃO conte Reels nem Stories do mês: agende todo dia (passo 6), 1 Story por dia.
+Só se o Metricool recusar o agendamento 2 vezes: entregue o vídeo com SendUserFile para postar à mão com adesivo de link, e relate o erro exato. Nunca faça upgrade nem pague nada.
 
 ## 3. Roteiro novo (15 a 20 s, 230 a 330 caracteres, pt-BR falado)
 Estrutura: gancho curto → exemplo de ideia engraçada "e se…" (NOVO, nunca repetido do histórico) → "escreve a ideia e a inteligência artificial faz o vídeo" → "São três vídeos grátis por dia." → "Entra no meu perfil: o link tá na bio." → "E responde aqui embaixo: <pergunta do dia>?"
